@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/(.*)", "destination": "https://luxquant.tw/", "permanent": false }
+  ]
+}
